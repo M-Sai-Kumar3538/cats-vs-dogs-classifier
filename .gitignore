@@ -1,0 +1,17 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.cache/
+
+outputs/
+data/
+data_real/
+data_real_split/
+test_realjpg/
+
+*.pth
+*.pt
+
+.ipynb_checkpoints/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
